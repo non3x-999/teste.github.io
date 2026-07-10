@@ -1,0 +1,35 @@
+@font-face {
+    font-family: button;
+    src: url(./font/sound_wave_2/SoundWaveRacing-Regular.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'h1';
+    src: url(./font/bronzier/Bronzier-Medium.ttf) format('truetype');
+}
+
+h1 {
+    font-family: 'h1';
+    font-weight: normal;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    font-family: 'button';
+    font-weight: normal;
+    font-size: 20px;
+    border: none;
+    position: absolute;
+    bottom: 700px;
+
+}
+
+a {
+    display: flex;
+    justify-content: center;
+    align-items: first baseline;
+    height: 100vh; /* altura da tela */ 
+}
+

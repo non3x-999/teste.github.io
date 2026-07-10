@@ -1,0 +1,130 @@
+@font-face {
+    font-family: 'button';
+    src: url(font/sound_wave_2/SoundWaveRacing-Regular.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'h1';
+    src: url(font/bronzier/Bronzier-Medium.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'p';
+    src: url(font/creator_genius/Creator\ Genius.ttf) format('truetype');
+}
+
+h1 {
+    font-family: 'h1';
+    font-weight: normal;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.div1 {
+    position: relative;
+    left: 800px;
+    width: 500px;
+    height: 360px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.div2 {
+    position: relative;
+    left: 800px;
+    width: 500px;
+    height: 360px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.div3 {
+    position: relative;
+    left: 800px;
+    width: 500px;
+    height: 360px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.div_p {
+    font-family: 'p';
+    display: flex;
+    justify-content: center;
+}
+
+.div_a {
+    display: flex;
+    justify-content: center;
+}
+
+.div_span {
+    font-family: 'p';
+    font-weight: normal;
+    display: flex;
+    justify-content: center;
+}
+
+.div_button {
+    font-family: 'button';
+    font-weight: normal;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.voltar {
+    display: flex;
+    justify-content: center;
+    border: none;
+    
+}
+
+button{
+    font-family: 'button';
+    border: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .div1 {
+    
+    font-weight: normal;
+    display: flex;
+    justify-content: center;
+    align-items: first baseline;
+    
+
+}
+
+ a {
+    display: flex;
+    justify-content: center;
+    align-items:
+   /* altura da tela */
+
+
+/* p {
+    font-family: 'h1';
+    font-weight: normal;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+} */
+
+/* voltar {
+    font-family: 'button';
+    font-weight: normal;
+    font-size: 20px;
+    border: none;
+    position: absolute;
+    bottom: 800px;
+ } */
